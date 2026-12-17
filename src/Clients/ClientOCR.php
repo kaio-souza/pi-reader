@@ -28,7 +28,7 @@ class ClientOCR extends Client
     private $servers = [
         1 => 'https://apipro1.ocr.space/parse/image',
         2 => 'https://apipro2.ocr.space/parse/image',
-        3 => 'https://apipro3.ocr.space/parse/image'
+//        3 => 'https://apipro3.ocr.space/parse/image'
     ];
 
     /**
